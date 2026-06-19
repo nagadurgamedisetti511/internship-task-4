@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nagadurga Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Portfolio</h2>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#todo">To-Do</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <img src="C:/Users/nagad/Downloads/WhatsApp Image 2026-06-18 at 8.41.27 PM.jpeg" alt="Profile">
+
+    <h1>Nagadurga Medisetti</h1>
+
+    <h3>MCA Student | Web Developer</h3>
+
+    <p>
+        Passionate about Web Development,
+        Python Programming and Data Analytics
+    </p>
+
+
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="about">
+        <p>
+            Hello! I'm Nagadurga, an MCA student passionate about
+            Web Development, Python Programming, Data Analytics,
+            and UI/UX Design.
+        </p>
+
+        <p>
+            I enjoy building responsive websites, interactive web
+            applications, and solving real-world problems through
+            technology.
+        </p>
+
+        <p>
+            Currently I am improving my skills through projects,
+            internships and continuous learning.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>       
+        <div class="skill">Excel</div>
+        <div class="skill">Power BI</div>
+    </div>
+</section>
+
+<section id="todo">
+    <h2>To-Do App</h2>
+
+    <div class="todo-box">
+        <input type="text" id="taskInput" placeholder="Enter Task">
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+    </div>
+</section>
+
+<section id="products">
+
+    <h2>Product Listing</h2>
+
+    <div class="controls">
+
+        <select id="filter" onchange="filterProducts()">
+            <option value="all">All</option>
+            <option value="Laptop">Laptop</option>
+            <option value="Mobile">Mobile</option>
+        </select>
+
+        <button onclick="sortProducts()">Sort By Price</button>
+
+    </div>
+
+    <div id="productContainer" class="product-container"></div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form class="contact-form">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <input type="text" placeholder="Subject">
+
+        <textarea rows="5" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Nagadurga Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
